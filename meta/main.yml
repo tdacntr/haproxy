@@ -1,23 +1,16 @@
----
-dependencies: []
-
 galaxy_info:
+  author: tdactr
+  description: HAProxy automation role
+  company: tdactr
+  namespace: tdactr  # Bu çox vacibdir
   role_name: haproxy
-  author: geerlingguy
-  description: HAProxy installation and configuration.
-  company: "Midwestern Mac, LLC"
-  license: "license (BSD, MIT)"
-  min_ansible_version: 2.10
+  license: MIT
+  min_ansible_version: 2.9
   platforms:
-    - name: Ubuntu
+    - name: EL
       versions:
-        - precise
-        - trusty
-        - xenial
+        - 8
+        - 9
   galaxy_tags:
-    - web
     - networking
-    - cloud
-    - haproxy
     - loadbalancer
-    - http
